@@ -83,6 +83,9 @@ $$
 
 plot the CDF of the Z score as a histogram.
 
+### 2.1 Plot CDFs 
+
+in a single axis plot the empirical CDF of $Z_n$ for each of the $n=10,20,...,100$ in addition plot the CDF of the standard normal distrabution denoted $\Phi(z)$ as reference.
 
 ## 3. Error plots
 
